@@ -491,20 +491,3 @@ The project also helped me understand the importance of evaluating machine learn
 
 Moving forward, I would like to explore more advanced NLP techniques, semantic embeddings and machine learning algorithms to improve the performance and capabilities of similar text classification systems.
 
----
-
-## Author
-
-**Mohammad Aswaan Hussain**
-
-Computer Science Engineering Graduate | 2026
-
-CMR Technical Campus
-
-Interested in Business Analytics, Data Science, Machine Learning and AI Engineering.
-
-**Email:** [aswaangjl@gmail.com](mailto:aswaangjl@gmail.com)
-
----
-
-If you find this project interesting or have suggestions for improvement, feel free to connect with me or explore my other repositories.
